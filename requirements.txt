@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+langdetect
+sentence_transformers
+seaborn
+fastapi
+uvicorn
+openpyxl
